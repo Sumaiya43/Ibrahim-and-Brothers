@@ -29,6 +29,7 @@ const NavLink = () => {
             aria-current={pathname === "/" ? "page" : undefined}>Contact Us</Link>
         </li>
     </ul>
+    
   )
 }
 

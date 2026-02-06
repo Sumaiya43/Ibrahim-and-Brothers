@@ -1,0 +1,6 @@
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=Sumaiyabegum43@gmail.com
+SMTP_PASS=alvbefdczrclovfc
+RECEIVE_EMAIL=Sumaiyabegum43@gmail.com
+CHOKIDAR_USEPOLLING=true

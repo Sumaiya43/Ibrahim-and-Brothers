@@ -4,15 +4,15 @@ import style from "./Hero.module.css";
 const Hero = () => {
   return (
     <header className={` ${style.hero}`}>
-     <div className={style.media}>
-         <Image
-        src="/coverfinal.png"
-        fill
-        priority
-        alt="Green ballon backdrop with moon and star lights"
-        className={style.heroImg}
-      />
-     </div>
+      {/* <div className={style.media}>
+        <Image
+          src="/mycover.png"
+          fill
+          priority
+          alt="Green ballon backdrop with moon and star lights"
+          className={style.heroImg}
+        />
+      </div> */}
 
       <div className={style.content}>
         <h1>Beautiful Event Decorations for Your Special Moments</h1>

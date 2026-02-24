@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24333A"/>
+      <stop offset="1" stop-color="#1A282F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="220" y1="680" x2="1320" y2="240">
+      <stop offset="0" stop-color="#54A8DC"/>
+      <stop offset="1" stop-color="#B8E4FA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <g opacity="0.2" stroke="#8FCBE9" stroke-width="2">
+    <path d="M180 730H1420"/>
+    <path d="M180 610H1420"/>
+    <path d="M180 490H1420"/>
+    <path d="M180 370H1420"/>
+    <path d="M180 250H1420"/>
+  </g>
+
+  <g opacity="0.35" stroke="#8FCBE9" stroke-width="4">
+    <path d="M220 730V200"/>
+    <path d="M220 730H1420"/>
+  </g>
+
+  <polyline
+    points="260,650 430,600 610,560 790,480 980,420 1160,330 1320,230"
+    fill="none"
+    stroke="url(#line)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path d="M1288 232L1320 230L1318 262" stroke="#B8E4FA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="#B8E4FA" opacity="0.9">
+    <circle cx="260" cy="650" r="8"/>
+    <circle cx="430" cy="600" r="8"/>
+    <circle cx="610" cy="560" r="8"/>
+    <circle cx="790" cy="480" r="8"/>
+    <circle cx="980" cy="420" r="8"/>
+    <circle cx="1160" cy="330" r="8"/>
+    <circle cx="1320" cy="230" r="10"/>
+  </g>
+</svg>

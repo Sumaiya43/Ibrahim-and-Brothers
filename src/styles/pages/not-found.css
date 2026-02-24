@@ -1,0 +1,11 @@
+@import "./shared-page.css";
+
+.notFound__card {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.notFound__title {
+  margin: 0 0 10px;
+}

@@ -11,6 +11,3 @@ npm run dev
 - Retail (/retail)
 - About (/about)
 - Contact (/contact)
-# Ibrahimandbrothers
-# Ibrahimandbrothers
-# Ibrahim-Brothers

@@ -1,4 +1,4 @@
-# Ibrahim & Brothers — Multi-page (Professional sections)
+# Ibrahim & Brothers
 
 ## Run
 npm install
